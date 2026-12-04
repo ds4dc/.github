@@ -14,7 +14,9 @@ We are generously supported by the Alan Lennox Boyd Foundation.
 - Day 2 - [Data cleaning with Open Refine](https://ds4dc.github.io/OpenRefine-ecology-lesson/)
 - Day 3 - Geonomia, a georeferencing toolbox
 - Day 4 - [Charting and mapping with R](https://ds4dc.github.io/R-ecology-lesson/)
-- Day 5 - Application to own data
+- Day 5 - Application to own data, adding extensions to Open Refine
+    - [Simplify addition of columns from data in repositories](https://github.com/ds4dc/openrefine-extension-columns/releases/tag/v0.1.0)
+    - [Gallery view of images, maps](https://github.com/ds4dc/openrefine-extension-viewer/releases/tag/v0.1.0)
 
 ## Course preparation
 
