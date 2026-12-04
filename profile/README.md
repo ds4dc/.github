@@ -8,6 +8,14 @@ We are generously supported by the Alan Lennox Boyd Foundation.
 - "Dry-run" workshops through October 2026 at RBG Kew 
 - Training course and workshop, 30th November - 4th December 2026, Forest Research Institute of Malaysia, Kuala Lumpur.
 
+## Materials
+
+- Day 1 - Introduction to the digital extended specimen, digitisation approaches
+- Day 2 - [Data cleaning with Open Refine](https://ds4dc.github.io/OpenRefine-ecology-lesson/)
+- Day 3 - Geonomia, a georeferencing toolbox
+- Day 4 - [Charting and mapping with R](https://ds4dc.github.io/R-ecology-lesson/)
+- Day 5 - Application to own data
+
 ## Course preparation
 
 - Install Open Refine and R (instructions below)
