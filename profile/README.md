@@ -11,10 +11,10 @@ We are generously supported by the Alan Lennox Boyd Foundation.
 ## Materials
 
 - Day 1 - Introduction to the digital extended specimen, digitisation approaches
-- Day 2 - [Data cleaning with Open Refine](https://ds4dc.github.io/OpenRefine-ecology-lesson/)
-- Day 3 - Geonomia, a georeferencing toolbox
-- Day 4 - [Charting and mapping with R](https://ds4dc.github.io/R-ecology-lesson/)
-- Day 5 - Application to own data, adding extensions to Open Refine
+- Day 2 - Data cleaning with Open Refine: [lesson plan](https://ds4dc.github.io/OpenRefine-ecology-lesson/), [shared notes](https://hackmd.io/JvOxIifiT26N6KY0liMa9Q?both#Day-2---open-refine)
+- Day 3 - Geonomia, a georeferencing toolbox: [shared notes](https://hackmd.io/JvOxIifiT26N6KY0liMa9Q?both#Day-3---specimen-grouping)
+- Day 4 - Charting and mapping with R: [lesson plan](https://ds4dc.github.io/R-ecology-lesson/), [shared notes](https://hackmd.io/JvOxIifiT26N6KY0liMa9Q?both#R)
+- Day 5 - Application to own data, adding extensions to Open Refine ([shared notes](https://hackmd.io/JvOxIifiT26N6KY0liMa9Q?both#Day-5))
     - [Simplify addition of columns from data in repositories](https://github.com/ds4dc/openrefine-extension-columns/releases/tag/v0.1.0)
     - [Gallery view of images, maps](https://github.com/ds4dc/openrefine-extension-viewer/releases/tag/v0.1.0)
 
