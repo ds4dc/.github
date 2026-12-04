@@ -18,6 +18,8 @@ We are generously supported by the Alan Lennox Boyd Foundation.
     - [Simplify addition of columns from data in repositories](https://github.com/ds4dc/openrefine-extension-columns/releases/tag/v0.1.0)
     - [Gallery view of images, maps](https://github.com/ds4dc/openrefine-extension-viewer/releases/tag/v0.1.0)
 
+[Shared notes document](https://hackmd.io/@nickynicolson/r1hoYIK1Qx/https%3A%2F%2Fhackmd.io%2FJvOxIifiT26N6KY0liMa9Q%2Fpublish)
+
 ## Course preparation
 
 - Install Open Refine and R (instructions below)
